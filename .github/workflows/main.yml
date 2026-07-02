@@ -29,7 +29,7 @@ jobs:
       - name: Build EXE
         run: |
           cd MyVote
-          pyinstaller --onefile --name kyeremeh --add-data "public;public" --add-data "data;data" --add-data "schema.sql;." server.py
+          pyinstaller --onefile --name kyeremeh --add-data "public;public" --add-data "data;data" server.py
           
       - name: Upload EXE
         uses: actions/upload-artifact@v4
