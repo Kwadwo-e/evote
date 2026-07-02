@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MyVote icon">
+  <rect width="512" height="512" rx="96" fill="#17634d"/>
+  <path d="M134 152h244c20 0 36 16 36 36v176c0 20-16 36-36 36H134c-20 0-36-16-36-36V188c0-20 16-36 36-36Z" fill="#f6f7f2"/>
+  <path d="M158 220h196" stroke="#17634d" stroke-width="28" stroke-linecap="round"/>
+  <path d="M160 284h116" stroke="#17634d" stroke-width="28" stroke-linecap="round"/>
+  <path d="m255 303 47 47 93-112" fill="none" stroke="#d38c1d" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

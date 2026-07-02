@@ -1,0 +1,20 @@
+{
+  "name": "myvote",
+  "version": "1.0.0",
+  "description": "Local LAN electronic voting system for OWBRHE.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:local": "HOST=127.0.0.1 node server.js",
+    "check": "node --check server.js && node --check public/app.js && node --check public/service-worker.js",
+    "build:windows-installer": "powershell -ExecutionPolicy Bypass -File ./scripts/build-windows-installer.ps1"
+  },
+  "keywords": [
+    "voting",
+    "pwa",
+    "lan",
+    "election"
+  ],
+  "author": "Evans Kwadwo Kyeremeh",
+  "license": "UNLICENSED"
+}

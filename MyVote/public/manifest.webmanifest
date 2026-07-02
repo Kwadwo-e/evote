@@ -1,0 +1,19 @@
+{
+  "name": "OWBRHE MyVote",
+  "short_name": "MyVote",
+  "description": "Local LAN electronic voting system for OWBRHE election headquarters.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f7f2",
+  "theme_color": "#17634d",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
